@@ -1,0 +1,29 @@
+.page-container{
+    margin-left: 250px;
+    margin-top: 70px;
+    padding: 30px;
+}
+
+.table-card{
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.page-title{
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.top-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.action-btn {
+    margin-right: 8px;
+}
